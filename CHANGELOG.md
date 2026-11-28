@@ -8,6 +8,7 @@ Dates use the Asia/Jakarta timezone, based on the original GitHub commit timesta
 
 ### Added
 - Added the Sentry Browser SDK loader to `index.html` on the `integration/sentry-browser` branch for client-side error monitoring. This is not active in production until the branch is merged and deployed.
+- Added Anti-Slop Audit 002 at `anti-slop/audit-002-2026-11-29.md`; audit findings are pending user approval and no application code was changed.
 
 ## [1.5] - 2026-01-15
 
